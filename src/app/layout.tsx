@@ -24,6 +24,11 @@ export default function RootLayout({
 }>) {
   return (
     <html className="bg-gradient-to-tr from-blue-500 to-indigo-600" lang="en">
+      <head>
+        {/* accessibility menu + skip link + statement link (a11y-kit) */}
+        {/* eslint-disable-next-line @next/next/no-sync-scripts */}
+        <script src="/a11y.js" data-site="Trivia Competitors" data-lang="en" />
+      </head>
       <SessionProvider>
         <body className={varelaRound.className}>
           <div className="min-h-screen flex flex-col"> 
